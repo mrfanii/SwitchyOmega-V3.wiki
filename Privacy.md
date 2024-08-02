@@ -3,7 +3,7 @@ English
 
 SwitchyOmega is free software. We care about your privacy as much as you do. We don't share your data with anyone except for options syncing purposes. All user data usages are listed below.
 
-You don't have to trust me for this. Feel free to [read the source code](https://github.com/FelisCatus/SwitchyOmega) to see what exactly SwitchyOmega does, or consult an expert on this.
+You don't have to trust me for this. Feel free to [read the source code](https://github.com/mrfanii/SwitchyOmega-V3) to see what exactly SwitchyOmega does, or consult an expert on this.
 
 ### Proxy
 
