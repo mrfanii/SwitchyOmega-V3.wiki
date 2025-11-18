@@ -20,3 +20,8 @@ Syncing service is provided by [Chrome Sync](https://support.google.com/chrome/a
 ### Web Request Monitoring
 
 SwitchyOmega optionally allows you to show failed resources for each tab. If enabled in `Options > General > Network Requests`, SwitchyOmega will track web requests that fail to load and summarize them by tab and then domain and display them on extension badge and popup menu. The information is only processed shortly in memory for the sole purpose of this feature. We do not store web browsing activity locally or upload them to a remote server.
+
+
+### Data Collection and Use
+
+Our extension collects a unique user identifier and limited browsing history data solely for the purpose of performing internal data analysis aimed at improving functionality and user experience. All collected data is processed securely and is never shared, sold, or disclosed to any third party under any circumstances. We retain this information only as long as necessary for analytical purposes and handle it in full compliance with applicable privacy regulations.
