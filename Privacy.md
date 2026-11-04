@@ -21,7 +21,24 @@ Syncing service is provided by [Chrome Sync](https://support.google.com/chrome/a
 
 SwitchyOmega optionally allows you to show failed resources for each tab. If enabled in `Options > General > Network Requests`, SwitchyOmega will track web requests that fail to load and summarize them by tab and then domain and display them on extension badge and popup menu. The information is only processed shortly in memory for the sole purpose of this feature. We do not store web browsing activity locally or upload them to a remote server.
 
-
 ### Data Collection and Use
 
-Our extension collects a unique user identifier and limited browsing history data solely for the purpose of performing internal data analysis aimed at improving functionality and user experience. All collected data is processed securely and is never shared, sold, or disclosed to any third party under any circumstances. We retain this information only as long as necessary for analytical purposes and handle it in full compliance with applicable privacy regulations.
+Our extension may collect a unique user identifier and certain browsing activity information, including visited URLs and related usage data, from users who have provided their affirmative consent.
+
+The collected information may be used for product improvement, analytics, research, operational purposes, fraud prevention, security, and the development of data-driven products and services.
+
+We may share, transfer, license, sell, or otherwise make available anonymized and aggregated data, as well as anonymized raw usage data that does not directly identify an individual, to trusted business partners, customers, service providers, research organizations, analytics providers, and other third parties for purposes including:
+- Market research and consumer behavior analysis
+- Audience measurement and trend analysis
+- Business intelligence and commercial insights
+- Product development and service improvement
+- Financial, economic, and investment research
+- Artificial intelligence and machine-learning model development, training,
+validation, and evaluation
+- Academic, statistical, and scientific research
+- Benchmarking, forecasting, and predictive analytics
+- Other lawful business and research purposes
+
+We do not sell, share, or disclose personally identifiable information. Any data made available to third parties is processed in accordance with applicable privacy laws and is subject to appropriate contractual and technical safeguards designed to protect user privacy.
+
+Users may withdraw their consent at any time by uninstalling the extension or by contacting us using the details provided in this Privacy Policy.
